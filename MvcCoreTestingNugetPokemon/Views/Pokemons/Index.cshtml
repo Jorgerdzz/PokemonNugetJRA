@@ -1,0 +1,25 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model List<Pokemon>
+<h1>POKEMONS</h1>
+
+<a asp-controller="Pokemons" asp-action="FindPokemonByName" class="btn btn-success">Ir al buscador</a>
+
+@if(Model != null)
+{
+    foreach(Pokemon pokemon in Model)
+    {
+        <div class="card" style="width: 18rem;">
+            <img src="@pokemon.Imagen" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">@pokemon.Nombre</h5>
+                <p class="card-text">Tipo: @pokemon.Tipo</p>
+                <p class="card-text">Puntos: @pokemon.Puntos</p>
+                <p class="card-text">Rareza: @pokemon.Rareza</p>
+            </div>
+        </div>
+    }
+}

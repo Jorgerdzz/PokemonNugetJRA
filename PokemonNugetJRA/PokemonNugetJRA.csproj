@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Title>PokemonNugetJRA</Title>
+    <Description>Nuget de Pokemons</Description>
+    <PackageIcon>atletilaurel.png</PackageIcon>
+    <PackageTags>atleti;pokemons;atm;pokemon</PackageTags>
+    <Version>2.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="pokemon.xml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="pokemon.xml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="atletilaurel.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>

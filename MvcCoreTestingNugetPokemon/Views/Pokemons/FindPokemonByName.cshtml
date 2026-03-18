@@ -1,0 +1,27 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Pokemon
+
+<h1>Buscador de pokemons</h1>
+
+<form method="post">
+   <label>Introduzca un nombre:</label>
+   <input type="text" name="name" class="form-control"/>
+   <button type="submit" class="btn btn-info">Buscar</button>
+</form>
+
+@if(Model != null)
+{
+    <div class="card" style="width: 18rem;">
+        <img src="@Model.Imagen" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">@Model.Nombre</h5>
+            <p class="card-text">Tipo: @Model.Tipo</p>
+            <p class="card-text">Puntos: @Model.Puntos</p>
+            <p class="card-text">Rareza: @Model.Rareza</p>
+        </div>
+    </div>
+}
